@@ -7,7 +7,7 @@
 
 ## 方法使用
 
-* [存储操作](https://github.com/weimin96/oss-spring-starter/wiki/存储操作接口说明)
+* [存储操作](https://github.com/weimin96/oss-spring-starter/wiki/PutOperations Guider)
 * * [文件上传](https://github.com/weimin96/oss-spring-starter/wiki/存储操作接口说明#%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6)
 * * [文件夹上传](https://github.com/weimin96/oss-spring-starter/wiki/存储操作接口说明#%E4%B8%8A%E4%BC%A0%E6%96%87%E4%BB%B6%E5%A4%B9)
 * * [拷贝对象到目标存储桶](https://github.com/weimin96/oss-spring-starter/wiki/存储操作接口说明#%E6%95%B0%E6%8D%AE%E6%B1%87%E8%81%9A%E6%8B%B7%E8%B4%9D%E5%AF%B9%E8%B1%A1%E5%88%B0%E7%9B%AE%E6%A0%87%E5%AD%98%E5%82%A8%E6%A1%B6)

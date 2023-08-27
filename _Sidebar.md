@@ -10,4 +10,3 @@
 * [存储操作](https://github.com/weimin96/oss-spring-starter/wiki/PutOperations-Guide)
 * [查询操作](https://github.com/weimin96/oss-spring-starter/wiki/QueryOperations-Guide)
 * [删除操作](https://github.com/weimin96/oss-spring-starter/wiki/DeleteOperations-Guide)
-

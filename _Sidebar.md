@@ -21,3 +21,4 @@
 * * [获取目录结构](https://github.com/weimin96/oss-spring-starter/wiki/查询操作接口说明#获取目录结构)
 * [删除操作](https://github.com/weimin96/oss-spring-starter/wiki/删除操作接口说明)
 * * [删除文件](https://github.com/weimin96/oss-spring-starter/wiki/删除操作接口说明#删除文件)
+* * [删除文件夹](https://github.com/weimin96/oss-spring-starter/wiki/删除操作接口说明#删除文件夹)
